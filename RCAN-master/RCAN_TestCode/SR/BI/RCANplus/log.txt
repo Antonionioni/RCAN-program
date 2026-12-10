@@ -1,0 +1,50 @@
+
+Evaluation:
+[MyImage x4]	PSNR: 0.000 (Best: 0.000 @epoch 1)
+Total time: 15.89s, ave time: 2.65s
+
+
+Evaluation:
+[MyImage x8]	PSNR: 0.000 (Best: 0.000 @epoch 1)
+Total time: 29.40s, ave time: 2.94s
+
+
+Evaluation:
+[MyImage x4]	PSNR: 0.000 (Best: 0.000 @epoch 1)
+Total time: 74.49s, ave time: 7.45s
+
+
+Evaluation:
+[MyImage x4]	PSNR: 0.000 (Best: 0.000 @epoch 1)
+Total time: 72.65s, ave time: 7.26s
+
+
+Evaluation:
+[MyImage x4]	PSNR: 0.000 (Best: 0.000 @epoch 1)
+Total time: 77.56s, ave time: 7.76s
+
+
+Evaluation:
+[MyImage x4]	PSNR: 0.000 (Best: 0.000 @epoch 1)
+Total time: 73.50s, ave time: 7.35s
+
+
+Evaluation:
+[MyImage x4]	PSNR: 0.000 (Best: 0.000 @epoch 1)
+Total time: 79.19s, ave time: 7.92s
+
+
+Evaluation:
+[MyImage x4]	PSNR: 0.000 (Best: 0.000 @epoch 1)
+Total time: 77.04s, ave time: 7.70s
+
+
+Evaluation:
+[MyImage x4]	PSNR: 0.000 (Best: 0.000 @epoch 1)
+Total time: 76.69s, ave time: 7.67s
+
+
+Evaluation:
+[MyImage x4]	PSNR: 0.000 (Best: 0.000 @epoch 1)
+Total time: 76.56s, ave time: 7.66s
+

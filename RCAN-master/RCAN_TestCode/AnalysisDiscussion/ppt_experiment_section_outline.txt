@@ -1,0 +1,36 @@
+实验结果部分建议 PPT 页结构
+
+1. 实验设置
+- 80 张图像，8 类，每类 10 张。
+- BI x4：HR 经 Bicubic 下采样得到 LR。
+- 对比方法：Bicubic / RCAN / RCAN+。
+- 评价指标：PSNR / SSIM。
+- 说明：本实验是基于预训练 RCAN 的推理验证，不是重新训练。
+
+2. 总体定量结果
+- Bicubic：PSNR 30.84，SSIM 0.829。
+- RCAN：PSNR 32.93，SSIM 0.866。
+- RCAN+：PSNR 33.03，SSIM 0.867。
+- 结论：RCAN+ 相比 Bicubic 平均提升 2.19 dB PSNR 和 0.039 SSIM。
+
+3. 按类别分析
+- 提升最明显：06_objects_text_signs，PSNR +4.24 dB。
+- 其次明显：04_texture_macro_details，PSNR +2.78 dB；07_lowlight_night_fog，PSNR +2.65 dB。
+- 提升较有限：08_water_sky_smooth，PSNR +1.09 dB；01_natural_landscape，PSNR +1.13 dB。
+- 讨论重点：结构明确、边缘清晰、局部纹理明显的图像更容易被 RCAN 恢复；天空、水面、雾化和复杂远景等低频/高不确定区域提升有限。
+
+4. 成功案例页
+- 使用 visual_cases 中 best_gain 开头的图。
+- 讲解角度：Bicubic 更平滑，RCAN/RCAN+ 的边缘、轮廓和局部纹理更清晰。
+- 可选图：best_gain_06_objects_text_signs_03.png、best_gain_06_objects_text_signs_07.png。
+
+5. 失败或提升有限案例页
+- 使用 visual_cases 中 limited_gain 开头的图。
+- 讲解角度：水面、天空、雾化区域和复杂远景中，高频本身缺失严重，模型难以精确还原真实 HR。
+- 可选图：limited_gain_08_water_sky_smooth_10.png、limited_gain_01_natural_landscape_04.png。
+
+6. 实验结论页
+- RCAN 在标准 BI x4 设置下能较好恢复多数图像，尤其擅长边缘、纹理和物体轮廓。
+- RCAN+ 指标略高于 RCAN，但依赖 self-ensemble，推理开销更大。
+- 对平滑区域、雾化远景、复杂自然纹理等场景，恢复能力有限。
+- 该实验说明 RCAN 对 Bicubic 合成退化有效，但真实图像超分还需要考虑噪声、压缩、模糊等复杂退化。

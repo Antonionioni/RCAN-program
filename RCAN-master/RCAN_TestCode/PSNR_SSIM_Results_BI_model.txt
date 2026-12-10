@@ -1,0 +1,336 @@
+**********************
+Method_1: Bicubic; Set: 01_natural_landscape
+x4 1 01_natural_landscape_01_picsum_10_Bicubic_x4.png: PSNR= 27.882330 SSIM= 0.751774
+x4 2 01_natural_landscape_02_picsum_15_Bicubic_x4.png: PSNR= 26.760904 SSIM= 0.750983
+x4 3 01_natural_landscape_03_picsum_28_Bicubic_x4.png: PSNR= 23.714485 SSIM= 0.571933
+x4 4 01_natural_landscape_04_picsum_29_Bicubic_x4.png: PSNR= 19.799626 SSIM= 0.521096
+x4 5 01_natural_landscape_05_picsum_54_Bicubic_x4.png: PSNR= 31.360752 SSIM= 0.914599
+x4 6 01_natural_landscape_06_picsum_66_Bicubic_x4.png: PSNR= 32.046454 SSIM= 0.856066
+x4 7 01_natural_landscape_07_picsum_77_Bicubic_x4.png: PSNR= 27.980122 SSIM= 0.740052
+x4 8 01_natural_landscape_08_picsum_128_Bicubic_x4.png: PSNR= 28.141665 SSIM= 0.777109
+x4 9 01_natural_landscape_09_picsum_231_Bicubic_x4.png: PSNR= 26.073823 SSIM= 0.707043
+x4 10 01_natural_landscape_10_picsum_296_Bicubic_x4.png: PSNR= 27.446029 SSIM= 0.850500
+--------Mean--------
+x4: PSNR= 27.120619 SSIM= 0.744115
+**********************
+Method_1: Bicubic; Set: 02_architecture_urban
+x4 1 02_architecture_urban_01_picsum_49_Bicubic_x4.png: PSNR= 31.674652 SSIM= 0.917610
+x4 2 02_architecture_urban_02_picsum_57_Bicubic_x4.png: PSNR= 25.193778 SSIM= 0.744513
+x4 3 02_architecture_urban_03_picsum_61_Bicubic_x4.png: PSNR= 25.728085 SSIM= 0.738589
+x4 4 02_architecture_urban_04_picsum_78_Bicubic_x4.png: PSNR= 27.762792 SSIM= 0.696710
+x4 5 02_architecture_urban_05_picsum_101_Bicubic_x4.png: PSNR= 29.202629 SSIM= 0.875893
+x4 6 02_architecture_urban_06_picsum_142_Bicubic_x4.png: PSNR= 30.091824 SSIM= 0.800759
+x4 7 02_architecture_urban_07_picsum_193_Bicubic_x4.png: PSNR= 28.065461 SSIM= 0.775447
+x4 8 02_architecture_urban_08_picsum_214_Bicubic_x4.png: PSNR= 25.700529 SSIM= 0.711991
+x4 9 02_architecture_urban_09_picsum_238_Bicubic_x4.png: PSNR= 19.227351 SSIM= 0.524377
+x4 10 02_architecture_urban_10_picsum_299_Bicubic_x4.png: PSNR= 23.300607 SSIM= 0.641843
+--------Mean--------
+x4: PSNR= 26.594771 SSIM= 0.742773
+**********************
+Method_1: Bicubic; Set: 03_linear_edges_structures
+x4 1 03_linear_edges_structures_01_picsum_47_Bicubic_x4.png: PSNR= 28.013337 SSIM= 0.786813
+x4 2 03_linear_edges_structures_02_picsum_68_Bicubic_x4.png: PSNR= 29.819287 SSIM= 0.859103
+x4 3 03_linear_edges_structures_03_picsum_69_Bicubic_x4.png: PSNR= 31.337391 SSIM= 0.941497
+x4 4 03_linear_edges_structures_04_picsum_134_Bicubic_x4.png: PSNR= 27.414215 SSIM= 0.769192
+x4 5 03_linear_edges_structures_05_picsum_155_Bicubic_x4.png: PSNR= 25.555843 SSIM= 0.757807
+x4 6 03_linear_edges_structures_06_picsum_197_Bicubic_x4.png: PSNR= 20.917236 SSIM= 0.651612
+x4 7 03_linear_edges_structures_07_picsum_204_Bicubic_x4.png: PSNR= 25.562557 SSIM= 0.783858
+x4 8 03_linear_edges_structures_08_picsum_233_Bicubic_x4.png: PSNR= 22.347016 SSIM= 0.579028
+x4 9 03_linear_edges_structures_09_picsum_276_Bicubic_x4.png: PSNR= 24.197492 SSIM= 0.682112
+x4 10 03_linear_edges_structures_10_picsum_316_Bicubic_x4.png: PSNR= 25.408981 SSIM= 0.655828
+--------Mean--------
+x4: PSNR= 26.057336 SSIM= 0.746685
+**********************
+Method_1: Bicubic; Set: 04_texture_macro_details
+x4 1 04_texture_macro_details_01_picsum_19_Bicubic_x4.png: PSNR= 30.493054 SSIM= 0.893447
+x4 2 04_texture_macro_details_02_picsum_35_Bicubic_x4.png: PSNR= 37.707245 SSIM= 0.968849
+x4 3 04_texture_macro_details_03_picsum_40_Bicubic_x4.png: PSNR= 28.137754 SSIM= 0.895358
+x4 4 04_texture_macro_details_04_picsum_41_Bicubic_x4.png: PSNR= 40.884173 SSIM= 0.980515
+x4 5 04_texture_macro_details_05_picsum_75_Bicubic_x4.png: PSNR= 34.045548 SSIM= 0.922413
+x4 6 04_texture_macro_details_06_picsum_80_Bicubic_x4.png: PSNR= 43.176585 SSIM= 0.988007
+x4 7 04_texture_macro_details_07_picsum_102_Bicubic_x4.png: PSNR= 42.818107 SSIM= 0.978644
+x4 8 04_texture_macro_details_08_picsum_107_Bicubic_x4.png: PSNR= 31.898030 SSIM= 0.939296
+x4 9 04_texture_macro_details_09_picsum_123_Bicubic_x4.png: PSNR= 39.457872 SSIM= 0.966314
+x4 10 04_texture_macro_details_10_picsum_159_Bicubic_x4.png: PSNR= 36.356901 SSIM= 0.915906
+--------Mean--------
+x4: PSNR= 36.497527 SSIM= 0.944875
+**********************
+Method_1: Bicubic; Set: 05_people_human_scenes
+x4 1 05_people_human_scenes_01_picsum_22_Bicubic_x4.png: PSNR= 27.655818 SSIM= 0.636199
+x4 2 05_people_human_scenes_02_picsum_64_Bicubic_x4.png: PSNR= 34.795289 SSIM= 0.952806
+x4 3 05_people_human_scenes_03_picsum_65_Bicubic_x4.png: PSNR= 28.953847 SSIM= 0.826793
+x4 4 05_people_human_scenes_04_picsum_73_Bicubic_x4.png: PSNR= 40.672271 SSIM= 0.940655
+x4 5 05_people_human_scenes_05_picsum_91_Bicubic_x4.png: PSNR= 33.859750 SSIM= 0.919250
+x4 6 05_people_human_scenes_06_picsum_129_Bicubic_x4.png: PSNR= 34.756455 SSIM= 0.903059
+x4 7 05_people_human_scenes_07_picsum_177_Bicubic_x4.png: PSNR= 29.397221 SSIM= 0.789463
+x4 8 05_people_human_scenes_08_picsum_203_Bicubic_x4.png: PSNR= 28.926369 SSIM= 0.794204
+x4 9 05_people_human_scenes_09_picsum_291_Bicubic_x4.png: PSNR= 42.675412 SSIM= 0.961669
+x4 10 05_people_human_scenes_10_picsum_304_Bicubic_x4.png: PSNR= 38.611133 SSIM= 0.960964
+--------Mean--------
+x4: PSNR= 34.030357 SSIM= 0.868506
+**********************
+Method_1: Bicubic; Set: 06_objects_text_signs
+x4 1 06_objects_text_signs_01_picsum_20_Bicubic_x4.png: PSNR= 29.764528 SSIM= 0.888106
+x4 2 06_objects_text_signs_02_picsum_21_Bicubic_x4.png: PSNR= 27.990583 SSIM= 0.793243
+x4 3 06_objects_text_signs_03_picsum_24_Bicubic_x4.png: PSNR= 41.416551 SSIM= 0.980118
+x4 4 06_objects_text_signs_04_picsum_26_Bicubic_x4.png: PSNR= 30.749791 SSIM= 0.817271
+x4 5 06_objects_text_signs_05_picsum_30_Bicubic_x4.png: PSNR= 35.403511 SSIM= 0.952089
+x4 6 06_objects_text_signs_06_picsum_36_Bicubic_x4.png: PSNR= 28.229334 SSIM= 0.873445
+x4 7 06_objects_text_signs_07_picsum_63_Bicubic_x4.png: PSNR= 42.774568 SSIM= 0.993095
+x4 8 06_objects_text_signs_08_picsum_96_Bicubic_x4.png: PSNR= 37.650715 SSIM= 0.970969
+x4 9 06_objects_text_signs_09_picsum_145_Bicubic_x4.png: PSNR= 35.403093 SSIM= 0.948788
+x4 10 06_objects_text_signs_10_picsum_250_Bicubic_x4.png: PSNR= 33.821593 SSIM= 0.948394
+--------Mean--------
+x4: PSNR= 34.320427 SSIM= 0.916552
+**********************
+Method_1: Bicubic; Set: 07_lowlight_night_fog
+x4 1 07_lowlight_night_fog_01_picsum_43_Bicubic_x4.png: PSNR= 27.055495 SSIM= 0.806467
+x4 2 07_lowlight_night_fog_02_picsum_56_Bicubic_x4.png: PSNR= 48.677011 SSIM= 0.988567
+x4 3 07_lowlight_night_fog_03_picsum_84_Bicubic_x4.png: PSNR= 33.498511 SSIM= 0.942170
+x4 4 07_lowlight_night_fog_04_picsum_117_Bicubic_x4.png: PSNR= 40.119712 SSIM= 0.965456
+x4 5 07_lowlight_night_fog_05_picsum_120_Bicubic_x4.png: PSNR= 29.242835 SSIM= 0.636961
+x4 6 07_lowlight_night_fog_06_picsum_122_Bicubic_x4.png: PSNR= 29.030436 SSIM= 0.908966
+x4 7 07_lowlight_night_fog_07_picsum_149_Bicubic_x4.png: PSNR= 38.662610 SSIM= 0.982724
+x4 8 07_lowlight_night_fog_08_picsum_171_Bicubic_x4.png: PSNR= 33.675918 SSIM= 0.952630
+x4 9 07_lowlight_night_fog_09_picsum_195_Bicubic_x4.png: PSNR= 31.506073 SSIM= 0.918544
+x4 10 07_lowlight_night_fog_10_picsum_220_Bicubic_x4.png: PSNR= 33.377866 SSIM= 0.808328
+--------Mean--------
+x4: PSNR= 34.484647 SSIM= 0.891081
+**********************
+Method_1: Bicubic; Set: 08_water_sky_smooth
+x4 1 08_water_sky_smooth_01_picsum_12_Bicubic_x4.png: PSNR= 27.851301 SSIM= 0.883310
+x4 2 08_water_sky_smooth_02_picsum_13_Bicubic_x4.png: PSNR= 21.131372 SSIM= 0.642277
+x4 3 08_water_sky_smooth_03_picsum_14_Bicubic_x4.png: PSNR= 26.148946 SSIM= 0.716130
+x4 4 08_water_sky_smooth_04_picsum_16_Bicubic_x4.png: PSNR= 26.904104 SSIM= 0.747012
+x4 5 08_water_sky_smooth_05_picsum_50_Bicubic_x4.png: PSNR= 27.218046 SSIM= 0.693263
+x4 6 08_water_sky_smooth_06_picsum_51_Bicubic_x4.png: PSNR= 29.360340 SSIM= 0.793396
+x4 7 08_water_sky_smooth_07_picsum_124_Bicubic_x4.png: PSNR= 34.505461 SSIM= 0.859105
+x4 8 08_water_sky_smooth_08_picsum_147_Bicubic_x4.png: PSNR= 26.578311 SSIM= 0.870495
+x4 9 08_water_sky_smooth_09_picsum_176_Bicubic_x4.png: PSNR= 28.043448 SSIM= 0.767608
+x4 10 08_water_sky_smooth_10_picsum_302_Bicubic_x4.png: PSNR= 28.344657 SSIM= 0.775808
+--------Mean--------
+x4: PSNR= 27.608599 SSIM= 0.774840
+**********************
+Method_2: RCAN; Set: 01_natural_landscape
+x4 1 01_natural_landscape_01_picsum_10_RCAN_x4.png: PSNR= 28.556531 SSIM= 0.791116
+x4 2 01_natural_landscape_02_picsum_15_RCAN_x4.png: PSNR= 28.364072 SSIM= 0.816414
+x4 3 01_natural_landscape_03_picsum_28_RCAN_x4.png: PSNR= 24.528360 SSIM= 0.659360
+x4 4 01_natural_landscape_04_picsum_29_RCAN_x4.png: PSNR= 20.191836 SSIM= 0.587378
+x4 5 01_natural_landscape_05_picsum_54_RCAN_x4.png: PSNR= 33.339434 SSIM= 0.937830
+x4 6 01_natural_landscape_06_picsum_66_RCAN_x4.png: PSNR= 32.898594 SSIM= 0.879154
+x4 7 01_natural_landscape_07_picsum_77_RCAN_x4.png: PSNR= 29.921170 SSIM= 0.781831
+x4 8 01_natural_landscape_08_picsum_128_RCAN_x4.png: PSNR= 29.450186 SSIM= 0.836939
+x4 9 01_natural_landscape_09_picsum_231_RCAN_x4.png: PSNR= 26.803174 SSIM= 0.755505
+x4 10 01_natural_landscape_10_picsum_296_RCAN_x4.png: PSNR= 28.068260 SSIM= 0.876256
+--------Mean--------
+x4: PSNR= 28.212162 SSIM= 0.792178
+**********************
+Method_2: RCAN; Set: 02_architecture_urban
+x4 1 02_architecture_urban_01_picsum_49_RCAN_x4.png: PSNR= 34.400900 SSIM= 0.947941
+x4 2 02_architecture_urban_02_picsum_57_RCAN_x4.png: PSNR= 27.100991 SSIM= 0.825763
+x4 3 02_architecture_urban_03_picsum_61_RCAN_x4.png: PSNR= 27.101863 SSIM= 0.800255
+x4 4 02_architecture_urban_04_picsum_78_RCAN_x4.png: PSNR= 29.144204 SSIM= 0.758466
+x4 5 02_architecture_urban_05_picsum_101_RCAN_x4.png: PSNR= 31.469301 SSIM= 0.910323
+x4 6 02_architecture_urban_06_picsum_142_RCAN_x4.png: PSNR= 31.142649 SSIM= 0.824540
+x4 7 02_architecture_urban_07_picsum_193_RCAN_x4.png: PSNR= 29.354786 SSIM= 0.818066
+x4 8 02_architecture_urban_08_picsum_214_RCAN_x4.png: PSNR= 27.706412 SSIM= 0.804755
+x4 9 02_architecture_urban_09_picsum_238_RCAN_x4.png: PSNR= 20.900958 SSIM= 0.660074
+x4 10 02_architecture_urban_10_picsum_299_RCAN_x4.png: PSNR= 25.355382 SSIM= 0.770660
+--------Mean--------
+x4: PSNR= 28.367745 SSIM= 0.812084
+**********************
+Method_2: RCAN; Set: 03_linear_edges_structures
+x4 1 03_linear_edges_structures_01_picsum_47_RCAN_x4.png: PSNR= 30.100315 SSIM= 0.834515
+x4 2 03_linear_edges_structures_02_picsum_68_RCAN_x4.png: PSNR= 33.075824 SSIM= 0.901703
+x4 3 03_linear_edges_structures_03_picsum_69_RCAN_x4.png: PSNR= 33.651245 SSIM= 0.963089
+x4 4 03_linear_edges_structures_04_picsum_134_RCAN_x4.png: PSNR= 30.729690 SSIM= 0.844633
+x4 5 03_linear_edges_structures_05_picsum_155_RCAN_x4.png: PSNR= 26.642688 SSIM= 0.814687
+x4 6 03_linear_edges_structures_06_picsum_197_RCAN_x4.png: PSNR= 21.973855 SSIM= 0.731117
+x4 7 03_linear_edges_structures_07_picsum_204_RCAN_x4.png: PSNR= 27.325294 SSIM= 0.849323
+x4 8 03_linear_edges_structures_08_picsum_233_RCAN_x4.png: PSNR= 24.303319 SSIM= 0.695531
+x4 9 03_linear_edges_structures_09_picsum_276_RCAN_x4.png: PSNR= 24.914313 SSIM= 0.741359
+x4 10 03_linear_edges_structures_10_picsum_316_RCAN_x4.png: PSNR= 26.425685 SSIM= 0.711134
+--------Mean--------
+x4: PSNR= 27.914223 SSIM= 0.808709
+**********************
+Method_2: RCAN; Set: 04_texture_macro_details
+x4 1 04_texture_macro_details_01_picsum_19_RCAN_x4.png: PSNR= 31.853114 SSIM= 0.917644
+x4 2 04_texture_macro_details_02_picsum_35_RCAN_x4.png: PSNR= 42.382060 SSIM= 0.984564
+x4 3 04_texture_macro_details_03_picsum_40_RCAN_x4.png: PSNR= 29.161377 SSIM= 0.917816
+x4 4 04_texture_macro_details_04_picsum_41_RCAN_x4.png: PSNR= 43.631731 SSIM= 0.985527
+x4 5 04_texture_macro_details_05_picsum_75_RCAN_x4.png: PSNR= 37.999851 SSIM= 0.947486
+x4 6 04_texture_macro_details_06_picsum_80_RCAN_x4.png: PSNR= 46.423442 SSIM= 0.991455
+x4 7 04_texture_macro_details_07_picsum_102_RCAN_x4.png: PSNR= 45.430303 SSIM= 0.982626
+x4 8 04_texture_macro_details_08_picsum_107_RCAN_x4.png: PSNR= 34.582203 SSIM= 0.962607
+x4 9 04_texture_macro_details_09_picsum_123_RCAN_x4.png: PSNR= 41.828721 SSIM= 0.974922
+x4 10 04_texture_macro_details_10_picsum_159_RCAN_x4.png: PSNR= 38.788317 SSIM= 0.929995
+--------Mean--------
+x4: PSNR= 39.208112 SSIM= 0.959464
+**********************
+Method_2: RCAN; Set: 05_people_human_scenes
+x4 1 05_people_human_scenes_01_picsum_22_RCAN_x4.png: PSNR= 28.631083 SSIM= 0.688910
+x4 2 05_people_human_scenes_02_picsum_64_RCAN_x4.png: PSNR= 36.893213 SSIM= 0.968983
+x4 3 05_people_human_scenes_03_picsum_65_RCAN_x4.png: PSNR= 29.921308 SSIM= 0.851375
+x4 4 05_people_human_scenes_04_picsum_73_RCAN_x4.png: PSNR= 41.327053 SSIM= 0.945107
+x4 5 05_people_human_scenes_05_picsum_91_RCAN_x4.png: PSNR= 37.446891 SSIM= 0.935262
+x4 6 05_people_human_scenes_06_picsum_129_RCAN_x4.png: PSNR= 38.735536 SSIM= 0.929251
+x4 7 05_people_human_scenes_07_picsum_177_RCAN_x4.png: PSNR= 30.325514 SSIM= 0.815359
+x4 8 05_people_human_scenes_08_picsum_203_RCAN_x4.png: PSNR= 29.656179 SSIM= 0.817680
+x4 9 05_people_human_scenes_09_picsum_291_RCAN_x4.png: PSNR= 43.653422 SSIM= 0.967778
+x4 10 05_people_human_scenes_10_picsum_304_RCAN_x4.png: PSNR= 40.481659 SSIM= 0.967403
+--------Mean--------
+x4: PSNR= 35.707186 SSIM= 0.888711
+**********************
+Method_2: RCAN; Set: 06_objects_text_signs
+x4 1 06_objects_text_signs_01_picsum_20_RCAN_x4.png: PSNR= 33.702072 SSIM= 0.939712
+x4 2 06_objects_text_signs_02_picsum_21_RCAN_x4.png: PSNR= 30.982259 SSIM= 0.862219
+x4 3 06_objects_text_signs_03_picsum_24_RCAN_x4.png: PSNR= 46.644688 SSIM= 0.986474
+x4 4 06_objects_text_signs_04_picsum_26_RCAN_x4.png: PSNR= 31.910979 SSIM= 0.840067
+x4 5 06_objects_text_signs_05_picsum_30_RCAN_x4.png: PSNR= 39.373662 SSIM= 0.972273
+x4 6 06_objects_text_signs_06_picsum_36_RCAN_x4.png: PSNR= 31.463302 SSIM= 0.919513
+x4 7 06_objects_text_signs_07_picsum_63_RCAN_x4.png: PSNR= 50.201179 SSIM= 0.996635
+x4 8 06_objects_text_signs_08_picsum_96_RCAN_x4.png: PSNR= 42.887615 SSIM= 0.977939
+x4 9 06_objects_text_signs_09_picsum_145_RCAN_x4.png: PSNR= 38.235300 SSIM= 0.965952
+x4 10 06_objects_text_signs_10_picsum_250_RCAN_x4.png: PSNR= 38.655953 SSIM= 0.969921
+--------Mean--------
+x4: PSNR= 38.405701 SSIM= 0.943070
+**********************
+Method_2: RCAN; Set: 07_lowlight_night_fog
+x4 1 07_lowlight_night_fog_01_picsum_43_RCAN_x4.png: PSNR= 28.320479 SSIM= 0.849487
+x4 2 07_lowlight_night_fog_02_picsum_56_RCAN_x4.png: PSNR= 49.165806 SSIM= 0.989473
+x4 3 07_lowlight_night_fog_03_picsum_84_RCAN_x4.png: PSNR= 37.288167 SSIM= 0.970052
+x4 4 07_lowlight_night_fog_04_picsum_117_RCAN_x4.png: PSNR= 43.396757 SSIM= 0.974024
+x4 5 07_lowlight_night_fog_05_picsum_120_RCAN_x4.png: PSNR= 30.369726 SSIM= 0.673958
+x4 6 07_lowlight_night_fog_06_picsum_122_RCAN_x4.png: PSNR= 30.951852 SSIM= 0.939426
+x4 7 07_lowlight_night_fog_07_picsum_149_RCAN_x4.png: PSNR= 42.066177 SSIM= 0.987527
+x4 8 07_lowlight_night_fog_08_picsum_171_RCAN_x4.png: PSNR= 37.914626 SSIM= 0.974946
+x4 9 07_lowlight_night_fog_09_picsum_195_RCAN_x4.png: PSNR= 35.322965 SSIM= 0.949984
+x4 10 07_lowlight_night_fog_10_picsum_220_RCAN_x4.png: PSNR= 35.435457 SSIM= 0.833942
+--------Mean--------
+x4: PSNR= 37.023201 SSIM= 0.914282
+**********************
+Method_2: RCAN; Set: 08_water_sky_smooth
+x4 1 08_water_sky_smooth_01_picsum_12_RCAN_x4.png: PSNR= 29.115556 SSIM= 0.912455
+x4 2 08_water_sky_smooth_02_picsum_13_RCAN_x4.png: PSNR= 21.674304 SSIM= 0.697922
+x4 3 08_water_sky_smooth_03_picsum_14_RCAN_x4.png: PSNR= 27.099243 SSIM= 0.759620
+x4 4 08_water_sky_smooth_04_picsum_16_RCAN_x4.png: PSNR= 27.732821 SSIM= 0.786942
+x4 5 08_water_sky_smooth_05_picsum_50_RCAN_x4.png: PSNR= 28.765401 SSIM= 0.740095
+x4 6 08_water_sky_smooth_06_picsum_51_RCAN_x4.png: PSNR= 30.127199 SSIM= 0.819426
+x4 7 08_water_sky_smooth_07_picsum_124_RCAN_x4.png: PSNR= 35.917991 SSIM= 0.880362
+x4 8 08_water_sky_smooth_08_picsum_147_RCAN_x4.png: PSNR= 28.532015 SSIM= 0.915048
+x4 9 08_water_sky_smooth_09_picsum_176_RCAN_x4.png: PSNR= 28.744225 SSIM= 0.798931
+x4 10 08_water_sky_smooth_10_picsum_302_RCAN_x4.png: PSNR= 28.537904 SSIM= 0.791872
+--------Mean--------
+x4: PSNR= 28.624666 SSIM= 0.810267
+**********************
+Method_3: RCANplus; Set: 01_natural_landscape
+x4 1 01_natural_landscape_01_picsum_10_RCANplus_x4.png: PSNR= 28.579677 SSIM= 0.791809
+x4 2 01_natural_landscape_02_picsum_15_RCANplus_x4.png: PSNR= 28.410531 SSIM= 0.817449
+x4 3 01_natural_landscape_03_picsum_28_RCANplus_x4.png: PSNR= 24.556021 SSIM= 0.660582
+x4 4 01_natural_landscape_04_picsum_29_RCANplus_x4.png: PSNR= 20.204462 SSIM= 0.587867
+x4 5 01_natural_landscape_05_picsum_54_RCANplus_x4.png: PSNR= 33.381288 SSIM= 0.938138
+x4 6 01_natural_landscape_06_picsum_66_RCANplus_x4.png: PSNR= 32.939385 SSIM= 0.879722
+x4 7 01_natural_landscape_07_picsum_77_RCANplus_x4.png: PSNR= 30.040863 SSIM= 0.782996
+x4 8 01_natural_landscape_08_picsum_128_RCANplus_x4.png: PSNR= 29.511079 SSIM= 0.838167
+x4 9 01_natural_landscape_09_picsum_231_RCANplus_x4.png: PSNR= 26.820698 SSIM= 0.756060
+x4 10 01_natural_landscape_10_picsum_296_RCANplus_x4.png: PSNR= 28.081772 SSIM= 0.876439
+--------Mean--------
+x4: PSNR= 28.252578 SSIM= 0.792923
+**********************
+Method_3: RCANplus; Set: 02_architecture_urban
+x4 1 02_architecture_urban_01_picsum_49_RCANplus_x4.png: PSNR= 34.631276 SSIM= 0.949367
+x4 2 02_architecture_urban_02_picsum_57_RCANplus_x4.png: PSNR= 27.307312 SSIM= 0.829790
+x4 3 02_architecture_urban_03_picsum_61_RCANplus_x4.png: PSNR= 27.208838 SSIM= 0.802512
+x4 4 02_architecture_urban_04_picsum_78_RCANplus_x4.png: PSNR= 29.239109 SSIM= 0.760521
+x4 5 02_architecture_urban_05_picsum_101_RCANplus_x4.png: PSNR= 31.621382 SSIM= 0.911452
+x4 6 02_architecture_urban_06_picsum_142_RCANplus_x4.png: PSNR= 31.255975 SSIM= 0.825866
+x4 7 02_architecture_urban_07_picsum_193_RCANplus_x4.png: PSNR= 29.493737 SSIM= 0.820634
+x4 8 02_architecture_urban_08_picsum_214_RCANplus_x4.png: PSNR= 28.064587 SSIM= 0.812023
+x4 9 02_architecture_urban_09_picsum_238_RCANplus_x4.png: PSNR= 21.183639 SSIM= 0.670617
+x4 10 02_architecture_urban_10_picsum_299_RCANplus_x4.png: PSNR= 25.560658 SSIM= 0.776853
+--------Mean--------
+x4: PSNR= 28.556651 SSIM= 0.815964
+**********************
+Method_3: RCANplus; Set: 03_linear_edges_structures
+x4 1 03_linear_edges_structures_01_picsum_47_RCANplus_x4.png: PSNR= 30.187112 SSIM= 0.836165
+x4 2 03_linear_edges_structures_02_picsum_68_RCANplus_x4.png: PSNR= 33.168537 SSIM= 0.902482
+x4 3 03_linear_edges_structures_03_picsum_69_RCANplus_x4.png: PSNR= 33.567608 SSIM= 0.963127
+x4 4 03_linear_edges_structures_04_picsum_134_RCANplus_x4.png: PSNR= 30.877639 SSIM= 0.846399
+x4 5 03_linear_edges_structures_05_picsum_155_RCANplus_x4.png: PSNR= 26.695190 SSIM= 0.816386
+x4 6 03_linear_edges_structures_06_picsum_197_RCANplus_x4.png: PSNR= 22.029361 SSIM= 0.732393
+x4 7 03_linear_edges_structures_07_picsum_204_RCANplus_x4.png: PSNR= 27.412388 SSIM= 0.850942
+x4 8 03_linear_edges_structures_08_picsum_233_RCANplus_x4.png: PSNR= 24.489384 SSIM= 0.700921
+x4 9 03_linear_edges_structures_09_picsum_276_RCANplus_x4.png: PSNR= 24.994473 SSIM= 0.743473
+x4 10 03_linear_edges_structures_10_picsum_316_RCANplus_x4.png: PSNR= 26.426936 SSIM= 0.711625
+--------Mean--------
+x4: PSNR= 27.984863 SSIM= 0.810391
+**********************
+Method_3: RCANplus; Set: 04_texture_macro_details
+x4 1 04_texture_macro_details_01_picsum_19_RCANplus_x4.png: PSNR= 31.881289 SSIM= 0.917931
+x4 2 04_texture_macro_details_02_picsum_35_RCANplus_x4.png: PSNR= 42.547227 SSIM= 0.984922
+x4 3 04_texture_macro_details_03_picsum_40_RCANplus_x4.png: PSNR= 29.325029 SSIM= 0.918677
+x4 4 04_texture_macro_details_04_picsum_41_RCANplus_x4.png: PSNR= 43.688498 SSIM= 0.985589
+x4 5 04_texture_macro_details_05_picsum_75_RCANplus_x4.png: PSNR= 38.032550 SSIM= 0.947650
+x4 6 04_texture_macro_details_06_picsum_80_RCANplus_x4.png: PSNR= 46.455277 SSIM= 0.991459
+x4 7 04_texture_macro_details_07_picsum_102_RCANplus_x4.png: PSNR= 45.476093 SSIM= 0.982698
+x4 8 04_texture_macro_details_08_picsum_107_RCANplus_x4.png: PSNR= 34.711160 SSIM= 0.963192
+x4 9 04_texture_macro_details_09_picsum_123_RCANplus_x4.png: PSNR= 41.890684 SSIM= 0.975059
+x4 10 04_texture_macro_details_10_picsum_159_RCANplus_x4.png: PSNR= 38.815545 SSIM= 0.930130
+--------Mean--------
+x4: PSNR= 39.282335 SSIM= 0.959731
+**********************
+Method_3: RCANplus; Set: 05_people_human_scenes
+x4 1 05_people_human_scenes_01_picsum_22_RCANplus_x4.png: PSNR= 28.653575 SSIM= 0.689609
+x4 2 05_people_human_scenes_02_picsum_64_RCANplus_x4.png: PSNR= 36.983839 SSIM= 0.969334
+x4 3 05_people_human_scenes_03_picsum_65_RCANplus_x4.png: PSNR= 29.997842 SSIM= 0.851865
+x4 4 05_people_human_scenes_04_picsum_73_RCANplus_x4.png: PSNR= 41.345547 SSIM= 0.945166
+x4 5 05_people_human_scenes_05_picsum_91_RCANplus_x4.png: PSNR= 37.560111 SSIM= 0.935445
+x4 6 05_people_human_scenes_06_picsum_129_RCANplus_x4.png: PSNR= 38.857724 SSIM= 0.929778
+x4 7 05_people_human_scenes_07_picsum_177_RCANplus_x4.png: PSNR= 30.345211 SSIM= 0.815591
+x4 8 05_people_human_scenes_08_picsum_203_RCANplus_x4.png: PSNR= 29.682253 SSIM= 0.817908
+x4 9 05_people_human_scenes_09_picsum_291_RCANplus_x4.png: PSNR= 43.669850 SSIM= 0.967861
+x4 10 05_people_human_scenes_10_picsum_304_RCANplus_x4.png: PSNR= 40.687727 SSIM= 0.967815
+--------Mean--------
+x4: PSNR= 35.778368 SSIM= 0.889037
+**********************
+Method_3: RCANplus; Set: 06_objects_text_signs
+x4 1 06_objects_text_signs_01_picsum_20_RCANplus_x4.png: PSNR= 33.998272 SSIM= 0.942476
+x4 2 06_objects_text_signs_02_picsum_21_RCANplus_x4.png: PSNR= 31.045521 SSIM= 0.863275
+x4 3 06_objects_text_signs_03_picsum_24_RCANplus_x4.png: PSNR= 46.742448 SSIM= 0.986590
+x4 4 06_objects_text_signs_04_picsum_26_RCANplus_x4.png: PSNR= 31.960657 SSIM= 0.840894
+x4 5 06_objects_text_signs_05_picsum_30_RCANplus_x4.png: PSNR= 39.464778 SSIM= 0.972552
+x4 6 06_objects_text_signs_06_picsum_36_RCANplus_x4.png: PSNR= 31.669864 SSIM= 0.921457
+x4 7 06_objects_text_signs_07_picsum_63_RCANplus_x4.png: PSNR= 50.417864 SSIM= 0.996723
+x4 8 06_objects_text_signs_08_picsum_96_RCANplus_x4.png: PSNR= 42.989130 SSIM= 0.978045
+x4 9 06_objects_text_signs_09_picsum_145_RCANplus_x4.png: PSNR= 38.377006 SSIM= 0.966293
+x4 10 06_objects_text_signs_10_picsum_250_RCANplus_x4.png: PSNR= 38.939868 SSIM= 0.970539
+--------Mean--------
+x4: PSNR= 38.560541 SSIM= 0.943885
+**********************
+Method_3: RCANplus; Set: 07_lowlight_night_fog
+x4 1 07_lowlight_night_fog_01_picsum_43_RCANplus_x4.png: PSNR= 28.495279 SSIM= 0.851816
+x4 2 07_lowlight_night_fog_02_picsum_56_RCANplus_x4.png: PSNR= 49.171913 SSIM= 0.989488
+x4 3 07_lowlight_night_fog_03_picsum_84_RCANplus_x4.png: PSNR= 37.541600 SSIM= 0.971344
+x4 4 07_lowlight_night_fog_04_picsum_117_RCANplus_x4.png: PSNR= 43.442225 SSIM= 0.974148
+x4 5 07_lowlight_night_fog_05_picsum_120_RCANplus_x4.png: PSNR= 30.384138 SSIM= 0.674320
+x4 6 07_lowlight_night_fog_06_picsum_122_RCANplus_x4.png: PSNR= 31.121268 SSIM= 0.940490
+x4 7 07_lowlight_night_fog_07_picsum_149_RCANplus_x4.png: PSNR= 42.243852 SSIM= 0.987720
+x4 8 07_lowlight_night_fog_08_picsum_171_RCANplus_x4.png: PSNR= 38.065836 SSIM= 0.975393
+x4 9 07_lowlight_night_fog_09_picsum_195_RCANplus_x4.png: PSNR= 35.429324 SSIM= 0.950734
+x4 10 07_lowlight_night_fog_10_picsum_220_RCANplus_x4.png: PSNR= 35.493556 SSIM= 0.834415
+--------Mean--------
+x4: PSNR= 37.138899 SSIM= 0.914987
+**********************
+Method_3: RCANplus; Set: 08_water_sky_smooth
+x4 1 08_water_sky_smooth_01_picsum_12_RCANplus_x4.png: PSNR= 29.167258 SSIM= 0.912903
+x4 2 08_water_sky_smooth_02_picsum_13_RCANplus_x4.png: PSNR= 21.704592 SSIM= 0.699607
+x4 3 08_water_sky_smooth_03_picsum_14_RCANplus_x4.png: PSNR= 27.124011 SSIM= 0.760168
+x4 4 08_water_sky_smooth_04_picsum_16_RCANplus_x4.png: PSNR= 27.796385 SSIM= 0.788382
+x4 5 08_water_sky_smooth_05_picsum_50_RCANplus_x4.png: PSNR= 28.830185 SSIM= 0.741495
+x4 6 08_water_sky_smooth_06_picsum_51_RCANplus_x4.png: PSNR= 30.157320 SSIM= 0.819708
+x4 7 08_water_sky_smooth_07_picsum_124_RCANplus_x4.png: PSNR= 36.038274 SSIM= 0.881059
+x4 8 08_water_sky_smooth_08_picsum_147_RCANplus_x4.png: PSNR= 28.661507 SSIM= 0.917076
+x4 9 08_water_sky_smooth_09_picsum_176_RCANplus_x4.png: PSNR= 28.784437 SSIM= 0.799771
+x4 10 08_water_sky_smooth_10_picsum_302_RCANplus_x4.png: PSNR= 28.703370 SSIM= 0.794493
+--------Mean--------
+x4: PSNR= 28.696734 SSIM= 0.811466
